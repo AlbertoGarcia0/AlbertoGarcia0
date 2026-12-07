@@ -1,68 +1,55 @@
-<h2 align="center">👋 Hi, I'm Alberto García Aparicio</h2>
-<h3 align="center">Tech Lead Data · Data & Analytics Engineer</h3>
+# Alberto García Aparicio
 
-<p align="center">
-I build end-to-end data solutions, from ingestion and ETL pipelines on AWS to data modelling and Power BI dashboards.<br>
-Currently leading a data team and working where data engineering meets generative AI, designing AI agents that automate the development of complete BI solutions.
-</p>
+**Data Tech Lead · Business Intelligence & Data Engineering**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/alberto-garc%C3%ADa-aparicio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://AlbertoGarcia0.github.io"><img src="https://img.shields.io/badge/Website-222222?style=flat-square&logo=githubpages&logoColor=white" /></a>
-  <a href="https://albertogarcia0.github.io/ALBERTO_GARCIA_APARICIO_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-B31B1B?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
-  <a href="mailto:AlbertoGarciaAparicio0@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-</p>
+Computer engineer specialised in Business Intelligence and data: ETL processes, data architectures on AWS, dimensional modelling and Power BI dashboards. I lead data analytics projects at Global Suite Solutions and build AI agents that automate the generation of BI pipelines.
 
-## 🚀 What I do
+[Portfolio](https://albertogarcia0.github.io/) · [LinkedIn](https://www.linkedin.com/in/alberto-garc%C3%ADa-aparicio/) · [CV (PDF)](https://albertogarcia0.github.io/ALBERTO_GARCIA_APARICIO_CV.pdf) · [Email](mailto:albertogarciaaparicio0@gmail.com)
 
-- 🔄 **Data Engineering:** ETL/ELT pipelines with PySpark on AWS, orchestrated with Step Functions, Lambda and EventBridge.
-- 🧱 **Data Modelling:** Data Lake and Data Warehouse architectures (S3, Glue, Redshift) and dimensional models ready for analytics.
-- 📊 **Business Intelligence:** semantic models, DAX and Power BI dashboards that turn data into decisions.
-- 🤖 **Generative AI for data:** multi-agent workflows that automate requirements, ETL, modelling and reporting.
-- 🔐 **Data governance & security:** traceability, data quality and anonymisation in regulated (GRC) environments.
+## What I do
 
-## 🛠️ Tech stack
+- **End-to-end BI projects** for 10+ external clients and 4 internal departments, from ingestion to dashboard.
+- **Data engineering on AWS:** multi-source ETL with S3, Glue, Redshift and Athena, orchestrated with Lambda, Step Functions and EventBridge.
+- **Modelling and visualisation:** dimensional models, DAX and Power BI dashboards.
+- **AI for data:** intelligent agents that cut report preparation time by 40%, and multi-agent orchestration to generate BI pipelines.
+- **Technical leadership:** introduced Scrum in the data team.
 
-**Languages**
+## Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+| Area | Technologies |
+|---|---|
+| Data & BI | SQL, Power BI, DAX, dimensional modelling, SSIS, KNIME |
+| Cloud | AWS S3, Glue, Redshift, Athena, Lambda, Step Functions, EventBridge, PySpark, Docker |
+| Databases | Redshift, SQL Server, MariaDB/MySQL, MongoDB, Cassandra, HBase |
+| Big Data | Hadoop/HDFS, Hive, NiFi, Oozie, Spark MLlib, Flink |
+| AI | Agents and multi-agent orchestration |
+| Languages | Python, SQL, DAX, JavaScript |
 
-**Cloud & Data**
+## Featured projects
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![AWS Glue](https://img.shields.io/badge/AWS%20Glue-8C4FFF?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![Step Functions](https://img.shields.io/badge/Step%20Functions-E7157B?style=flat-square&logo=amazonwebservices&logoColor=white)
+**SHARK · Master's thesis, MSc in Business Intelligence and Big Data in Secure Environments (UVa/UBU/ULE)** · [thesis (PDF, Spanish)](https://albertogarcia0.github.io/TFM_Alberto_Garcia_Aparicio.pdf)
 
-**BI & Analytics**
+*Using BI in GRC environments with analytical dashboards.* S3 → Glue → Redshift → Power BI architecture, plus SHARK, an orchestrator of 4 AI agents (specification, star schema, ETL and PBIP). In a demonstration case, the full workflow took 55 minutes against an estimated 40 hours, with human review.
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tabular Editor](https://img.shields.io/badge/Tabular%20Editor-1F6FB2?style=flat-square)
+**BIKOI · Bachelor's thesis, BSc in Computer Engineering (UCLM)** · [thesis (PDF, Spanish)](https://albertogarcia0.github.io/TFG_Alberto_Garcia_Aparicio.pdf)
 
-**Databases**
+KPI dashboards and a React web app with Power BI Embedded to validate them.
 
-![Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**[TCE Doris](https://albertogarcia0.github.io/TCAEST/)** · [repository](https://github.com/AlbertoGarcia0/TCAEST)
 
-**AI & Tools**
+Production web app to prepare the Spanish public exam for Nursing Care Technicians (TCAE): almost 3,000 questions, 5 study modes, spaced repetition (Leitner system) and progress saved in localStorage.
 
-![AI Agents](https://img.shields.io/badge/AI%20Agents-000000?style=flat-square&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat-square)
+**[Portfolio](https://albertogarcia0.github.io/)** · [repository](https://github.com/AlbertoGarcia0/AlbertoGarcia0.github.io)
 
-## 🎓 Education
+Personal website in HTML, CSS and JavaScript, with no dependencies.
 
-- **MSc in Business Intelligence and Big Data in Secure Environments**, Universities of Burgos, León and Valladolid
-- **BSc in Computer Engineering (Information Technologies)**, University of Castilla-La Mancha
+## Certifications in progress
 
+- **AWS Certified Data Engineer – Associate (DEA-C01):** preparing, with my own labs (S3, Glue, Athena, PySpark, Parquet, Iceberg).
+- **MongoDB Associate Developer (Python):** Python learning path completed; exam pending.
+
+## Contact
+
+- Email: [albertogarciaaparicio0@gmail.com](mailto:albertogarciaaparicio0@gmail.com)
+- LinkedIn: [alberto-garcía-aparicio](https://www.linkedin.com/in/alberto-garc%C3%ADa-aparicio/)
+- Website: [albertogarcia0.github.io](https://albertogarcia0.github.io/)
